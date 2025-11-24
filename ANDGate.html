@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>AND Logic Gate Button Switcher</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+
+    .display img {
+      width: 400px;
+      height: 250px;
+      border: 2px solid #000;
+      border-radius: 10px;
+      margin-bottom: 40px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .buttons button {
+      font-size: 18px;
+      padding: 15px 25px;
+      cursor: pointer;
+      border: 2px solid #000;
+      border-radius: 5px;
+      background-color: #fff;
+    }
+
+    .buttons button:hover {
+      background-color: #f0f0f0;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 16px;
+      text-decoration: none;
+      color: #000;
+      border: 2px solid #000;
+      padding: 10px 20px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    .back-link:hover {
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>AND Logic Gate Button Switcher</h1>
+
+  <div class="display">
+    <img id="gateImage" src="on.jpg" alt="AND Gate">
+  </div>
+
+  <div class="buttons">
+    <button onclick="changeImage('1.jpg')">0 AND 0</button>
+    <button onclick="changeImage('2.jpg')">0 AND 1</button>
+    <button onclick="changeImage('3.jpg')">1 AND 0</button>
+    <button onclick="changeImage('4.jpg')">1 AND 1</button>
+  </div>
+
+  <a href="index.html" class="back-link">Back to Course</a>
+
+  <script>
+    function changeImage(src) {
+      document.getElementById('gateImage').src = src;
+    }
+  </script>
+
+</body>
+
+</html>
